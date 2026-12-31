@@ -1,0 +1,8 @@
+Metric,Value,Scope
+MSE_ms_squared,33.946487175839785,Training data only (15 sample rows)
+RMSE_ms,5.826361401066689,Training data only (15 sample rows)
+MAE_ms,5.174858552540514,Training data only (15 sample rows)
+R_squared,0.9396466361034503,Training data only (15 sample rows)
+Intercept,-6.608614884645075,Fitted linear regression model
+Time_of_Day_Hours_Coefficient,-0.18296240282675522,Fitted linear regression model
+Traffic_Volume_Mbps_Coefficient,0.07711027888466908,Fitted linear regression model

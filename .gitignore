@@ -1,0 +1,18 @@
+# Python environment and caches
+.venv/
+venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Visual Studio/editor-local state
+.vs/
+*.suo
+*.user
+.vscode/
+.idea/
+
+# Operating system artifacts
+.DS_Store
+Thumbs.db

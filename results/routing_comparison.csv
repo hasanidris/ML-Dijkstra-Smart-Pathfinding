@@ -1,0 +1,3 @@
+Route,StaticCost,PredictedLatencyMs,SelectedByStatic,SelectedByML
+Library -> Science Building -> Engineering Hall,20,111.28359783288408,True,False
+Library -> Student Center -> Engineering Hall,50,3.329207394347385,False,True
